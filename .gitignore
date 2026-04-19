@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+env/
+venv/
+
+# Results
+benchmark_results.json
+*.csv
+
+# IDE
+.vscode/
+.idea/
